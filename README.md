@@ -14,11 +14,15 @@ all data in them is public or synthetic.
 - **[telehealth-access-explorer](https://github.com/wenchensheng/telehealth-access-explorer)** — Where do Medicare patients still use telehealth, and who depends on it most? SQL + Python analysis of public CMS data (2020–2026) behind a phone-first app with state trends, rural/urban and equity gaps.
 - **[clinic-pocket-huddle](https://github.com/wenchensheng/clinic-pocket-huddle)** — A phone app for the clinic manager's 8am huddle: today's no-show risk with a suggested action per appointment, yesterday's KPIs vs target, and 12-week trends. SQL, Python, scikit-learn on synthetic data.
 - **[hybrid-clinic-kpi-dashboard](https://github.com/wenchensheng/hybrid-clinic-kpi-dashboard)** — Virtual vs in-person primary care compared on access, attendance, productivity and revenue across a six-clinic network, with CMS Medicare data as national context.
-- **[healthcare-cost-prediction](https://github.com/wenchensheng/healthcare-cost-prediction)** — Gradient-boosting pipelines for individual healthcare cost prediction, validated end to end: a public-dataset baseline (R² 0.8485) and a full Kaggle competition run (below).
+- **[healthcare-cost-prediction](https://github.com/wenchensheng/healthcare-cost-prediction)** — Gradient-boosting pipelines for individual healthcare cost prediction, packaged as a modular, unit-tested Python project with CI: a public-dataset baseline (R² 0.8485) and a full Kaggle competition run (below).
 
 ## Kaggle
 
 - **Predictive Modeling for Healthcare Costs in Vietnam** (community competition) — **1st of 78 teams**, public leaderboard RMSE **2.24397** (as of Nov 25, 2026). Six submissions improving 2.69057 → 2.24397, driven by leakage-safe household features, segment target encoding, and household age-composition features with a CatBoost blend. [Writeup](https://github.com/wenchensheng/healthcare-cost-prediction/tree/main/kaggle-vietnam)
+
+## Open source
+
+- **OHDSI / HADES** — [Add reusable workflow for the HADES package check](https://github.com/OHDSI/actions/pull/1): implements the long-standing request in [OHDSI/Hades#10](https://github.com/OHDSI/Hades/issues/10) for central GitHub Actions shared by all HADES R packages. The original attempt stalled because a composite action cannot access the calling repository's secrets; the PR solves it with a reusable workflow invoked with `secrets: inherit`, porting the per-package check + release workflow unchanged.
 
 ## Skills
 
