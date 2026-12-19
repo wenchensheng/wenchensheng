@@ -24,6 +24,10 @@ all data in them is public or synthetic.
 
 - **OHDSI / HADES** — [Add reusable workflow for the HADES package check](https://github.com/OHDSI/actions/pull/1): implements the long-standing request in [OHDSI/Hades#10](https://github.com/OHDSI/Hades/issues/10) for central GitHub Actions shared by all HADES R packages. The original attempt stalled because a composite action cannot access the calling repository's secrets; the PR solves it with a reusable workflow invoked with `secrets: inherit`, porting the per-package check + release workflow unchanged.
 
+## Writing
+
+- **[I Traced My Healthcare Claims Agent with Sentry](https://dev.to/wenchensheng/i-traced-my-healthcare-claims-agent-with-sentry-the-loop-got-cheaper-then-the-trace-caught-a-35np)** (DEV, Dec 2026) — my Sentry Agent Tracing Challenge submission: the full [CareLens](https://github.com/wenchensheng/carelens-sentry) story — harness waste measured in traces, an efficiency headline humbled by a real model, and a trace catching a confidently wrong denial rate, plus the fix verified in the traces.
+
 ## Skills
 
 - **Epic reporting:** Cogito, Clarity Data Model, Caboodle Data Model (certified)
